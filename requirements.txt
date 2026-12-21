@@ -1,0 +1,3 @@
+numpy
+# only for the optional transcribe_tables.py (reads the supplement PDFs):
+pymupdf
