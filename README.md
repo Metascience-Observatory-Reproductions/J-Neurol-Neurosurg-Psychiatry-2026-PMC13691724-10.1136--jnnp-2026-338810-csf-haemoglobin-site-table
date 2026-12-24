@@ -48,7 +48,7 @@ Findings discussed in this README file are presented for informational purposes 
    z <- rnorm(3058)          # the first 3,058 draws of R's default normal stream
    round(6 + z[3046:3058], 2)  # draws 3045-3057 (0-based): Site_F, LD cohort, days 2-14
    ```
-   It prints `[1] 6.20 6.74 5.62 8.38 5.11 4.96 8.37 6.56 5.55 5.07 6.48 6.24 4.66`. These equal page 7, column `Site_F`: day 2 "6.2, 6.2 (NA)", day 3 "6.74, 6.74 (NA)", day 4 "5.62, 5.62 (NA)", day 5 "8.38, 8.38 (NA)", and so on to day 14 "4.66, 4.66 (NA)". At this site one LD patient was sampled on days 2-14, so each cell holds a single value.
+   It prints `[1] 6.20 6.74 5.62 8.38 5.11 4.96 8.37 6.56 5.55 5.07 6.48 6.24 4.66`. These equal page 7, column `Site_F`: day 2 "6.2, 6.2 (NA)", day 3 "6.74, 6.74 (NA)", day 4 "5.62, 5.62 (NA)", day 5 "8.38, 8.38 (NA)", and so on to day 14 "4.66, 4.66 (NA)". At this site one LD patient was sampled on days 2-14, so each cell for days 2-14 holds a single value (day 1 is "NA, NA (NA)").
 6. **The same in R.** `Rscript replay.R` runs `generate.R` and compares its output with the transcription. Its last line is `675 of 675 printed entries of Supplementary Table 3 reproduced in R (644 numbers and 31 NA)`.
 
 ## Table
